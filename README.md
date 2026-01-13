@@ -128,8 +128,9 @@ This project uses the [Mobile Reviews Sentiment and Specification](https://www.k
 Follow the Quick Start guide above.
 
 ### Cloud Deployment
-- **Backend**: Deployed to  Vercel but you can deploy it to Railway, Render, or Heroku
-- **Frontend**: Deployed to Vercel, but you can deployt it to  Netlify, or GitHub Pages
+- **Live Demo**: [https://nlp-project-sentimentai.vercel.app/](https://nlp-project-sentimentai.vercel.app/)
+- **Backend**: Deployed to Vercel (or Railway/Render/Heroku)
+- **Frontend**: Deployed to Vercel (or Netlify/GitHub Pages)
 
 ## 📝 License
 
